@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1 {
+            text-align: center;
+            font-size: larger;
+            border: groove, 7px;
+        }
+
+        .A {
+            border: groove, 7px, rgb(5, 99, 29);
+            padding: 20px;
+        }
+
+
+        a:link {
+            text-decoration: none;
+        }
+
+        a:visited {
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: hotpink;
+            text-decoration: underline;
+            background-color: rgb(0, 0, 0);
+            padding: 10px;
+            display: inline-block;
+        }
+    </style>
+</head>
+
+<body>
+    <h1> Meal Bolus Calculation for Insulin Dosing</h1>
+    <p>
+    <h3>Definition</h3>
+    Meal bolus is the dose of rapid-acting insulin given to cover carbohydrates eaten in a meal.
+    <h5>It is calculated using:</h5>
+    <ul>
+        <li> Insulin-to-Carbohydrate Ratio (ICR)</li>
+        <li> Correction Dose (using ISF)</li>
+        <li>Active Insulin (IOB)</li>
+    </ul>
+    <hr>
+    </p>
+    <p>
+    <h3>1️⃣ Insulin-to-Carbohydrate Ratio (ICR)</h3>
+    <h5>Definition</h5>
+    ICR = how many grams of carbohydrate are covered by 1 unit of insulin
+    <h3>Meal Bolus equation</h3>
+    Carb Bolus = Total Carbs (g) / ICR
+    </p>
+    <hr>
+    <p>
+    <h3>2️⃣ Correction Dose equation</h3>
+    Correction = (Current BG−Target BG) / ISF
+    </p>
+    <p>
+    <h3>3️⃣ Total Meal Bolus equation</h3>
+    Total Bolus = Carb Bolus + Correction Bolus − Insulin on Board (IOB)
+    </p>
+    <p>
+    <h3>4️⃣ Insulin Type and When to Inject ?</h3>
+    <div class="A">
+        ultra Rapid-acting : Inject 0–10 min before meal <br>
+        Rapid-acting : Inject 10–20 min before meal <br>
+        Regular : Inject 20-30 min before meal
+    </div>
+    </p>
+    <hr>
+    <p>
+    <h3>>5️⃣ Important Clinical Considerations</h3>
+    <ul>
+        <li>Exercise before or after meal</li>
+        <li>Illness or stress</li>
+        <li>High-fat meals (delayed glucose rise)</li>
+        <li>Pediatric vs adult sensitivity</li>
+    </ul>
+    </p>
+    <hr>
+    <p>
+    <h3>Teaching Key Message</h3>
+    <ul>
+        <li> Meal bolus = Carbs coverage + correction – active Insulin </li>
+        <li>ICR controls post-meal spikes</li>
+        <li> ISF corrects high glucose</li>
+    </ul>
+    </p>
+
+    <a href="index.html">Home</a>
+    <a href="index2.html" style="padding-left:200px ;">Back</a>
+
+</body>
+
+</html>
