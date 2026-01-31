@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1 {
+            text-align: center;
+            font-size: larger;
+            border: groove, 7px, rgb(41, 148, 230);
+        }
+
+        a:link {
+            text-decoration: none;
+        }
+
+        a:visited {
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: hotpink;
+            text-decoration: underline;
+            background-color: rgb(0, 0, 0);
+            padding: 10px;
+            display: inline-block;
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1>Treatment of hypoglycemia, Hyperglycemia in patients using CGM</h1>
+    <p>
+    <h3> Hypoglycemia Management (CGM-guided)</h3>
+    <h5>🔹 Mild/Moderate Hypoglycemia (70–54 mg/dL)</h5>
+    <h5>Rule of 15:</h5>
+    <ul>
+        <li>Give 15 g fast-acting carbohydrates</li>
+        <li>Recheck CGM or fingerstick after 15 min</li>
+        <li>Repeat if needed</li>
+    </ul>
+    <h5>Examples:</h5>
+    <ul>
+        <li>3 glucose tablets</li>
+        <li>120 ml juice</li>
+        <li>1 tablespoon sugar or honey</li>
+    </ul>
+    <h5>🔹 Severe Hypoglycemia (below 54 mg/dL or unconscious)</h5>
+    <ul>
+        <li>Glucagon injection (IM/SC or nasal)</li>
+        <li>Emergency services</li>
+    </ul>
+    <h5>🔹 CGM Pump Integration Actions</h5>
+    <ul>
+        <li>Suspend insulin (LGS or PLGS)</li>
+        <li>Hybrid Closed Loop automatically reduces basal insulin</li>
+    </ul>
+    <hr>
+    </p>
+    <p>
+    <h3> Hyperglycemia Management (CGM-guided)</h3>
+    <h5>🔹 Step 1: Check Cause</h5>
+    <ul>
+        <li>Missed bolus</li>
+        <li>Infusion set failure</li>
+        <li>Illness / stress</li>
+        <li>High carbohydrate intake</li>
+    </ul>
+    <h5>🔹 Step 2: Correction Bolus</h5>
+    Use ISF (Insulin Sensitivity Factor): <br>
+    CorrectionDose=(CurrentBG−TargetBG)/ISF
+    <h5>🔹 Step 3: Ketone Check</h5>
+    If CGM > 250 mg/dL for > 2 hours:
+    <ul>
+        <li>Check blood/urine ketones</li>
+        <li>Increase fluids</li>
+        <li>Give correction insulin</li>
+        <li>Change infusion set if pump user</li>
+    </ul>
+    <h5>🔹 Step 4: Monitor Trend Arrows</h5>
+    <ul>
+        <li>↑↑ Rapid rising → increase correction</li>
+        <li>↓↓ Rapid falling → reduce insulin dose</li>
+    </ul>
+    </p>
+    <hr>
+    <button onclick="print()">Print</button>
+    <hr>
+    <a href="index.html">Home</a>
+    <a href="INDEX3.html" style="padding-left:200px ;">Back</a>
+
+</body>
+
+</html>

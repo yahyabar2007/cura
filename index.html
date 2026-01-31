@@ -1,29 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
+        h1 {
+            text-align: center;
+            font-size: larger;
+                         border: groove, 7px, rgb(41, 148, 230);
+        }
+
         a:link {
-    text-decoration: none;
-}
-a:visited {
-    text-decoration: none;
-}
-a:hover {
-    color: hotpink;
-    text-decoration: underline;
-    background-color: rgb(0, 0, 0);
-    padding: 10px;
-    display: inline-block;
-}
+            text-decoration: none;
+        }
+
+        a:visited {
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: hotpink;
+            text-decoration: underline;
+            background-color: rgb(0, 0, 0);
+            padding: 10px;
+            display: inline-block;
+        }
+
+        .X {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .Y {
+            display: flex;
+            flex-direction: column;
+        }
+        .Z {
+                     display: flex;
+            flex-direction: column;   
+        }
     </style>
 </head>
+
 <body>
     <h1>Diabetes education program</h1>
-    <a href="index2.html">Basics</a>
-    <a href="INDEX3.html">CGM</a>
-    <a href="index4.html">Insulin Pump</a>
+    <a href="index2.html" class="X">Basics</a> <br>
+     <hr>
+    <a href="INDEX3.html" class="Y">CGM</a> <br>
+     <hr>
+    <a href="index4.html" class="Z">Insulin Pump</a>
+    <hr>
 </body>
+
 </html>
